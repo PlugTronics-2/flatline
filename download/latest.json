@@ -1,6 +1,6 @@
 {
- "version": "3.2.0",
- "file": "Flatline-Setup-3.2.0.exe",
- "sha256": "1e3f30a9da9afb3c4999181eaed6c724e6a7128d51bc3b60576dc325bba400f3",
- "news": "AMD graphics cards now show memory traffic (an estimate) and video encode and decode, where the card and driver report them."
+ "version": "3.2.1",
+ "file": "Flatline-Setup-3.2.1.exe",
+ "sha256": "ec29e27bb29c38e5f18b33aa33840c7bd0901baaf76c2cf3f669792b63e2292c",
+ "news": "The same as 3.2.0, packed again because Windows Defender wrongly blocked that setup file. AMD graphics cards show memory traffic (an estimate) and video encode and decode, where the card and driver report them."
 }
