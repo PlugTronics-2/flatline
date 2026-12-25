@@ -1,6 +1,6 @@
 {
- "version": "3.1.0",
- "file": "Flatline-Setup-3.1.0.exe",
- "sha256": "58d34b413411e5ed5572bd7f5ed6f0176b505899624aa7222f354e3afa20890d",
- "news": "Flatline now tells you when there is a newer version."
+ "version": "3.2.0",
+ "file": "Flatline-Setup-3.2.0.exe",
+ "sha256": "1e3f30a9da9afb3c4999181eaed6c724e6a7128d51bc3b60576dc325bba400f3",
+ "news": "AMD graphics cards now show memory traffic (an estimate) and video encode and decode, where the card and driver report them."
 }
