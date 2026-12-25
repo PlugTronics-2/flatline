@@ -1,6 +1,6 @@
 {
- "version": "3.2.1",
- "file": "Flatline-Setup-3.2.1.exe",
- "sha256": "ec29e27bb29c38e5f18b33aa33840c7bd0901baaf76c2cf3f669792b63e2292c",
- "news": "The same as 3.2.0, packed again because Windows Defender wrongly blocked that setup file. AMD graphics cards show memory traffic (an estimate) and video encode and decode, where the card and driver report them."
+ "version": "3.3.0",
+ "file": "Flatline-Setup-3.3.0.exe",
+ "sha256": "933ad7fd88d5c18bcf38112e39cefec3e554ace2df6c15bcd664072cf33112bf",
+ "news": "Every logical processor tile has its own small scrolling graph."
 }
